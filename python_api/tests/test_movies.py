@@ -3,7 +3,6 @@ from main import app
 
 client = TestClient(app)
 
-
 def test_get_movies():
 
     response = client.get("/movies")
